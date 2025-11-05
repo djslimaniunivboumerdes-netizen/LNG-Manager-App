@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+     <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+         android:orientation="vertical"
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:background="#1C1C1C"
+         android:padding="10dp"
+         android:layout_marginBottom="4dp">
+
+         <TextView
+             android:id="@+id/componentCodeSH"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Code SH"
+             android:textColor="#FF6600"
+             android:textSize="16sp"
+             android:textStyle="bold"/>
+
+         <TextView
+             android:id="@+id/componentDescription"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Description"
+             android:textColor="#FFFFFF"
+             android:textSize="14sp"
+             android:layout_marginTop="4dp"/>
+
+         <TextView
+             android:id="@+id/componentQuantity"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Qty: 0"
+             android:textColor="#CCCCCC"
+             android:textSize="12sp"
+             android:layout_marginTop="4dp"/>
+
+     </LinearLayout>

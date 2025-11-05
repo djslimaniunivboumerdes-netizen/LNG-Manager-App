@@ -1,0 +1,112 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sonatrach.gnl1zmanager"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+8-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+11-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:5:10-85
+11-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:5:27-82
+12
+13    <permission
+13-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/cb4a6659c7b0476bfa09f5409a9ea7e8/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+14        android:name="com.sonatrach.gnl1zmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/cb4a6659c7b0476bfa09f5409a9ea7e8/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/cb4a6659c7b0476bfa09f5409a9ea7e8/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.sonatrach.gnl1zmanager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/cb4a6659c7b0476bfa09f5409a9ea7e8/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/cb4a6659c7b0476bfa09f5409a9ea7e8/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:7:10-38:24
+20        android:allowBackup="true"
+20-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:8:14-40
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.9.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/cb4a6659c7b0476bfa09f5409a9ea7e8/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+24        android:icon="@mipmap/ic_launcher"
+24-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:9:14-48
+25        android:label="@string/app_name"
+25-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:10:14-46
+26        android:roundIcon="@mipmap/ic_launcher_round"
+26-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:11:14-59
+27        android:supportsRtl="true"
+27-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:12:14-40
+28        android:theme="@style/AppTheme" >
+28-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:13:14-45
+29        <activity
+29-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:15:14-22:25
+30            android:name="com.sonatrach.gnl1zmanager.MainActivity"
+30-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:16:18-46
+31            android:exported="true" >
+31-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:17:18-41
+32            <intent-filter>
+32-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:18:18-21:34
+33                <action android:name="android.intent.action.MAIN" />
+33-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:19:22-74
+33-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:19:30-71
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:20:22-82
+35-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:20:32-79
+36            </intent-filter>
+37        </activity>
+38        <activity android:name="com.sonatrach.gnl1zmanager.EquipmentInfoActivity" />
+38-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:24:14-64
+38-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:24:24-61
+39        <activity android:name="com.sonatrach.gnl1zmanager.ComponentsActivity" />
+39-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:25:14-61
+39-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:25:24-58
+40        <activity android:name="com.sonatrach.gnl1zmanager.AuthorActivity" />
+40-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:26:14-57
+40-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:26:24-54
+41
+42        <provider
+43            android:name="androidx.core.content.FileProvider"
+43-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:29:18-67
+44            android:authorities="com.sonatrach.gnl1zmanager.provider"
+44-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:30:18-65
+45            android:exported="false"
+45-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:31:18-42
+46            android:grantUriPermissions="true" >
+46-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:32:18-52
+47            <meta-data
+47-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:33:18-35:63
+48                android:name="android.support.FILE_PROVIDER_PATHS"
+48-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:34:22-72
+49                android:resource="@xml/provider_paths" />
+49-->/storage/emulated/0/Download/GNL1Z_Manager_Studio_v3/app/src/main/AndroidManifest.xml:35:22-60
+50        </provider>
+51        <provider
+51-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/0d2162a0d7157fe4f647b0fbe6c60e4f/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+52            android:name="androidx.startup.InitializationProvider"
+52-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/0d2162a0d7157fe4f647b0fbe6c60e4f/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+53            android:authorities="com.sonatrach.gnl1zmanager.androidx-startup"
+53-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/0d2162a0d7157fe4f647b0fbe6c60e4f/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+54            android:exported="false" >
+54-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/0d2162a0d7157fe4f647b0fbe6c60e4f/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+55            <meta-data
+55-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/0d2162a0d7157fe4f647b0fbe6c60e4f/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+56                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+56-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/0d2162a0d7157fe4f647b0fbe6c60e4f/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+57                android:value="androidx.startup" />
+57-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.termux/files/home/.gradle/caches/transforms-3/0d2162a0d7157fe4f647b0fbe6c60e4f/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+58            <meta-data
+58-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/ce646a5304369dcc52bf7604d693b6d6/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+59                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+59-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/ce646a5304369dcc52bf7604d693b6d6/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+60                android:value="androidx.startup" />
+60-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.termux/files/home/.gradle/caches/transforms-3/ce646a5304369dcc52bf7604d693b6d6/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+61        </provider>
+62    </application>
+63
+64</manifest>
